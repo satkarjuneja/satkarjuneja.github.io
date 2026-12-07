@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Draft: Why does Strum-Liouville Theory showup Everywhere ?"
-date: 2026-11-14
+date: 2026-12-07
 ---
 
 ## § 1. Introduction and Motivation
